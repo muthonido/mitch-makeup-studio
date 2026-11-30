@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import "./App.css";
 
 const WHATSAPP_NUMBER = "254115827477";
@@ -711,6 +712,7 @@ Please let me know if this appointment is available. I understand that my bookin
         <span>Book your look</span>
         <span>↗</span>
       </a>
+      <Analytics />
     </main>
   );
 }
